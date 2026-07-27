@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Teste de Impressão Térmica Dinâmica</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+    .container {
+      max-width: 400px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    select, button {
+      padding: 10px;
+      font-size: 16px;
+    }
+    button {
+      background-color: #28a745;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    button:hover {
+      background-color: #218838;
+    }
+    #status {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+    label {
+      font-weight: bold;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Configuração de Impressão</h2>
+    
+    <label for="printerSelect">Selecione a Impressora:</label>
+    <select id="printerSelect">
+      <option value="">Carregando impressoras...</option>
+    </select>
+
+    <label for="paperWidthSelect">Largura da Bobina:</label>
+    <select id="paperWidthSelect">
+      <option value="80">80 mm</option>
+      <option value="58">58 mm</option>
+    </select>
+
+    <button id="printBtn">Imprimir Comanda Teste</button>
+    <div id="status"></div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
